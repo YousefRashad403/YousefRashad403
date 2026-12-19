@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yousef Rashad
 
-<!--
-**YousefRashad403/YousefRashad403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer and STEAM educator, Port Said, Egypt.
 
-Here are some ideas to get you started:
+I build software and I teach children to build it. Around 1,200 hours teaching coding and robotics to ages 7 to 14 at Discovery Academy in Port Said.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently a UNDP Youth4Sustainability fellow in Ismailia, working on EcoPulse: cutting the electricity and water that data-centre cooling burns through, using thermal-load monitoring instead of running cooling at a fixed level.
+
+Other things I have worked on: a battery-swapping system for electric two and three wheelers, and a NASA Space Apps Challenge 2024 build.
+
+Reach me: [LinkedIn](https://www.linkedin.com/in/yousefrashad06/)
+
+Everything here is my own work unless a repo says otherwise.
