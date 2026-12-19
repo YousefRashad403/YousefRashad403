@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Yousef Rashad, full-stack engineer and STEAM educator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F9FA"/>
+      <stop offset="100%" stop-color="#EAEFF2"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2FB39C" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#2FB39C" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#2FB39C" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2FB39C" stop-opacity="0"/>
+      <animate attributeName="x1" values="-0.4;0.2;-0.4" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.4;1.0;0.4" dur="11s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="soft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2FB39C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#2FB39C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+
+  <circle cx="1055" cy="140" r="190" fill="url(#soft)">
+    <animate attributeName="opacity" values="0.45;0.85;0.45" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="1090" y="196" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="200" font-weight="700" fill="none" stroke="#93A6B1" stroke-opacity="0.22" stroke-width="1.4" letter-spacing="-6">YR</text>
+
+  <rect x="64" y="92" width="3" height="104" fill="#2FB39C"/>
+
+  <text x="96" y="88" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="13" letter-spacing="4.5" fill="#2FB39C">PORT SAID, EGYPT</text>
+
+  <text x="96" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="58" font-weight="700" letter-spacing="-1" fill="#0B1117">Yousef Rashad</text>
+
+  <text x="96" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="21" fill="#4A5C68">Full-stack engineer &#183; STEAM educator</text>
+
+  <rect x="0" y="272" width="1200" height="2" fill="url(#rule)"/>
+</svg>

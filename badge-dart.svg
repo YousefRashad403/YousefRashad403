@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="28" viewBox="0 0 59 28" role="img" aria-label="Dart">
+  <rect width="59" height="28" rx="6" fill="#2FB39C"/>
+  <circle cx="14" cy="14" r="2.6" fill="#07110F" fill-opacity="0.55"/>
+  <text x="24" y="18.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600"
+        fill="#07110F" letter-spacing="0.2">Dart</text>
+</svg>
