@@ -18,7 +18,7 @@
 
 **CIB Egypt** · IT internship, summer 2026. Predictive models, credit risk and fraud detection in banking.
 
-**Battery swapping** · electric two and three wheelers. A battery exchange facility for electric two and three wheelers.
+**Neo Kozmo** · Technical Team Lead, October 2023 to March 2024. A battery exchange facility for electric two and three wheelers.
 
 **NASA Space Apps Challenge 2024.** A build from the 2024 challenge.
 
