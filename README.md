@@ -10,22 +10,17 @@
 
 ### Now
 
-**EcoPulse** · UNDP Youth4Sustainability fellowship, Ismailia
-Cutting the electricity and water that data-centre cooling burns through, by monitoring thermal load and adjusting cooling in response, instead of running it at a fixed level all day.
+**EcoPulse** · UNDP Youth4Sustainability fellowship, Ismailia. Cutting the electricity and water that data-centre cooling burns through, by monitoring thermal load and adjusting cooling in response, instead of running it at a fixed level all day.
 
-**Discovery Academy** · Port Said
-Teaching coding and robotics to children aged 7 to 14.
+**Discovery Academy** · Port Said. Teaching coding and robotics to children aged 7 to 14.
 
 ### Behind me
 
-**CIB Egypt** · IT internship, summer 2026
-Predictive models, credit risk and fraud detection in banking.
+**CIB Egypt** · IT internship, summer 2026. Predictive models, credit risk and fraud detection in banking.
 
-**Battery swapping** · electric two and three wheelers
-A battery exchange facility for electric two and three wheelers.
+**Battery swapping** · electric two and three wheelers. A battery exchange facility for electric two and three wheelers.
 
-**NASA Space Apps Challenge 2024**
-A build from the 2024 challenge.
+**NASA Space Apps Challenge 2024.** A build from the 2024 challenge.
 
 ### Stack
 
