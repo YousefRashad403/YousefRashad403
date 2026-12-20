@@ -28,6 +28,6 @@
 
 ---
 
-**Reach me:** [LinkedIn](https://www.linkedin.com/in/yousefrashad06/)
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/yousefrashad06/) · [yousef.rashad.0913@gmail.com](mailto:yousef.rashad.0913@gmail.com) · [yousef.1321043@stemdakahlia.moe.edu.eg](mailto:yousef.1321043@stemdakahlia.moe.edu.eg)
 
 <sub>Everything here is my own work unless a repo says otherwise.</sub>
